@@ -84,20 +84,30 @@ export const featured = {
 
 export const projects: Project[] = [
   {
-    name: 'National Park Picker',
-    tagline: 'Plan a trip to any U.S. National Park',
+    name: 'National Park Planner',
+    tagline: 'An adventure-first guide to the national parks',
     description:
-      'A team project that pulls live data from the National Park Service and a weather API, so you can explore any park’s photos, activities, tours, alerts, and forecast in one place.',
+      'A guide built from my own trips: 38 national parks ranked, 88 hikes rated by effort, and live alerts and weather for every U.S. national park. A solo rebuild of an earlier team project, National Park Picker.',
     highlights: [
-      'Search with autocomplete across every park code',
-      'Parallel fetches render each section independently as it loads',
-      'Save and rank parks by priority, with favorites on the home screen',
+      'Interactive map and searchable hike table, with filters saved in the URL',
+      '.NET API that combines park alerts and weather and keeps the API key on the server',
+      'Automated tests and deployment to Azure through GitHub Actions',
     ],
-    stack: ['JavaScript', 'HTML', 'CSS', 'Materialize', 'NPS API', 'OpenWeather API'],
+    stack: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'MapLibre',
+      'C#',
+      '.NET',
+      'Azure Functions',
+      'Azure Static Web Apps',
+      'GitHub Actions',
+    ],
     image: `${base}img/park-planner.jpg`,
     imageAlt: 'Mountain valley in Glacier National Park',
-    repoUrl: 'https://github.com/joshuad1590/national-park-picker',
-    liveUrl: 'https://joshuad1590.github.io/national-park-picker/',
+    repoUrl: 'https://github.com/willjduncan/national-park-planner',
+    liveUrl: 'https://kind-plant-07baa9610.5.azurestaticapps.net/',
   },
   {
     name: 'Hidden Gems',
